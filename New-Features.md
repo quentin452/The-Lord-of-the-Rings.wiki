@@ -1,1 +1,1 @@
-t
+Attack Cooldown/metter disabled by default , so if you want to enable this function you need to enabling "Enable Attack Cooldown?" in lotr.cfg
