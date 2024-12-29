@@ -9,3 +9,5 @@ Made Mordor Gavel and Gravel not BlockFalling in LOTR dimension to prevent Large
 Disabling a banner behavior but fix tps lags caused by Explosion in LOTR dimension (and also disabling explosions in lotr dimensions)
 
 Removed PathFinder Patch and Door Interact Patch for compatibility
+
+Disable rain fog
