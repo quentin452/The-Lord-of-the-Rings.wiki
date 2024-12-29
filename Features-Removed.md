@@ -11,3 +11,5 @@ Disabling a banner behavior but fix tps lags caused by Explosion in LOTR dimensi
 Removed PathFinder Patch and Door Interact Patch for compatibility
 
 Disable rain fog
+
+Disabled check update
